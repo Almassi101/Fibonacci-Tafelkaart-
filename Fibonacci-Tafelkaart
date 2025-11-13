@@ -1,0 +1,28 @@
+def genereer_fibonacci():
+    n = int(input("voer het aantal stappen (n) in : "))
+    a = 1
+    b = 2
+
+    for i in range(n):
+        print(a, end=",")
+        volgende = a + b
+        a = b
+        b = volgende
+    print()
+
+
+def genereer_tafelkaart():
+    eindgetal = int(input("Voer het eindgetal (n) in voor de tafelkaart: "))
+
+    for rij in range(1, eindgetal + 1):
+        for kolom in range(1, eindgetal + 1):
+            resultaat = rij * kolom
+            print(resultaat, end=" ")
+        
+        print()
+
+
+if __name__ == "__main__":
+    genereer_fibonacci()
+    print("\n" + "="*30 + "\n") 
+    genereer_tafelkaart()
